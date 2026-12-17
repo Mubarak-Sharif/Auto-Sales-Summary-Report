@@ -12,7 +12,7 @@ A Python automation project that reads sales data from a CSV file and automatica
 
 <br>
 
-[What it does](#what-it-does) &nbsp;|&nbsp; [Charts](#charts) &nbsp;|&nbsp; [Sample results](#sample-results) &nbsp;|&nbsp; [How to run](#how-to-run) &nbsp;|&nbsp; [Tools used](#tools-used)
+[What it does](#what-it-does) &nbsp;|&nbsp; [Charts](#charts) &nbsp;|&nbsp; [Sample results](#sample-results) &nbsp;|&nbsp; [How to run](#how-to-run) &nbsp;|&nbsp; [Tools used](#tools-used) &nbsp;|&nbsp; [Author](#author)
 
 </div>
 
@@ -137,3 +137,17 @@ The report is created as `sales_summary_report.xlsx` in the same folder, and the
 
 > [!NOTE]
 > `sales_data.csv` contains sample data created for learning and portfolio purposes.
+
+---
+
+## Author
+
+<div align="center">
+
+**Mubarak Sharif**
+
+Data Analyst | Power BI, SQL, Excel, Python
+
+[LinkedIn](https://www.linkedin.com/in/mubarak-sharif) &nbsp;|&nbsp; [GitHub](https://github.com/Mubarak-Sharif) &nbsp;|&nbsp; [Portfolio](https://mubarak-sharif.github.io/)
+
+</div>
