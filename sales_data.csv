@@ -1,0 +1,31 @@
+Date,Region,Product,Quantity,Unit_Price
+2026-11-02,Karachi,Laptop,2,185000
+2026-11-03,Faisalabad,Laptop,3,185000
+2026-11-04,Faisalabad,Laptop,5,185000
+2026-11-05,Lahore,Headphones,1,8500
+2026-11-05,Lahore,Monitor,5,42000
+2026-11-06,Faisalabad,Keyboard,3,4500
+2026-11-08,Karachi,Headphones,4,8500
+2026-11-08,Karachi,Monitor,2,42000
+2026-11-08,Lahore,Mobile Phone,1,65000
+2026-11-09,Faisalabad,Monitor,4,42000
+2026-11-09,Karachi,Mobile Phone,5,65000
+2026-11-10,Islamabad,Monitor,2,42000
+2026-11-12,Lahore,Headphones,1,8500
+2026-11-12,Lahore,Mobile Phone,5,65000
+2026-11-13,Faisalabad,Mobile Phone,3,65000
+2026-11-15,Islamabad,Mobile Phone,3,65000
+2026-11-16,Karachi,Laptop,1,185000
+2026-11-19,Islamabad,Laptop,2,185000
+2026-11-20,Lahore,Monitor,2,42000
+2026-11-21,Karachi,Laptop,3,185000
+2026-11-22,Karachi,Monitor,4,42000
+2026-11-23,Faisalabad,Headphones,3,8500
+2026-11-23,Faisalabad,Mobile Phone,4,65000
+2026-11-23,Karachi,Laptop,2,185000
+2026-11-25,Islamabad,Laptop,2,185000
+2026-11-26,Karachi,Keyboard,5,4500
+2026-11-28,Islamabad,Monitor,3,42000
+2026-11-28,Karachi,Keyboard,3,4500
+2026-11-29,Islamabad,Mobile Phone,4,65000
+2026-11-30,Lahore,Headphones,1,8500
